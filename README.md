@@ -37,6 +37,7 @@ If you stay in one spot for too long, he will place tripwires in the immediate v
 
 He also has 30% increased movement speed.
 Mulo makes no footstep sounds and does not groan in pain.
+In addition, his body temperature is 28°, which makes him harder to spot, even with a thermal scope. 
 
 # CONTENT
 - His own face paint
