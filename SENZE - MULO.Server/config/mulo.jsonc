@@ -1,0 +1,24 @@
+{
+  "nightStartHour": 20,
+  "nightEndHour": 5,
+  "maps": {
+    "shoreline": {
+      "enabled": true,
+      "chance": 30,
+      "spawnMinDistance": 180,
+      "spawnMaxDistance": 220
+    },
+    "woods": {
+      "enabled": true,
+      "chance": 30,
+      "spawnMinDistance": 180,
+      "spawnMaxDistance": 220
+    },
+    "bigmap": {
+      "enabled": true,
+      "chance": 30,
+      "spawnMinDistance": 180,
+      "spawnMaxDistance": 220
+    }
+  }
+}

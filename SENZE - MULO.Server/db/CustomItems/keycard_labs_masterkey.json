@@ -1,0 +1,37 @@
+{
+  "6b0c62771cead05bf1179b0f": {
+    "itemTplToClone": "5c94bbff86f7747ee735c08f",
+    "parentId": "5c164d2286f774194c5e69fa",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "keycard_labs_masterkey.bundle",
+        "rcid": ""
+      },
+      "BackgroundColor": "green",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "Height": 1,
+      "LootExperience": 750,
+      "MaximumNumberOfUsage": 20,
+      "Width": 1,
+      "Weight": 0.01,
+      "RarityPvE": "Superrare"
+    },
+    "locales": {
+      "en": {
+        "name": "MASTERKEY",
+        "shortName": "MSTRKY",
+        "description": "An electronic key card that was reprogrammed by a former TerraGroup employee that can open any electronic door at Labs. Grants reusable access to Labs. Can unlock Labs keycard doors 20 times in total."
+      }
+    },
+    "fleaPriceRoubles": 15000000,
+    "handbookPriceRoubles": 750000,
+    "addtoBots": false,
+    "addtoInventorySlots": [],
+    "addtoTraders": false,
+    "addtoStaticLootContainers": false,
+    "addtoSecureFilters": false,
+    "staticLootContainers": []
+  }
+}

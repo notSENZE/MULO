@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net471</TargetFramework>
+    <LangVersion>10</LangVersion>
+    <Version>1.0.0</Version>
+    <AssemblyName>Mulo.Prepatch</AssemblyName>
+    <SptRoot Condition="'$(SptRoot)' == ''">S:\SPT</SptRoot>
+    <MoreBotsRoot Condition="'$(MoreBotsRoot)' == ''">$(SptRoot)</MoreBotsRoot>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\SENZE - MULO.Server\Shared\MuloIdentity.cs" Link="MuloIdentity.cs" />
+    <Reference Include="MoreBotsPrepatch" HintPath="$(MoreBotsRoot)\BepInEx\patchers\MoreBotsPrepatch\MoreBotsPrepatch.dll" Private="false" />
+    <Reference Include="BepInEx" HintPath="$(SptRoot)\BepInEx\core\BepInEx.dll" Private="false" />
+    <Reference Include="Mono.Cecil" HintPath="$(SptRoot)\BepInEx\core\Mono.Cecil.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(SptRoot)\EscapeFromTarkov_Data\Managed\UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(SptRoot)\EscapeFromTarkov_Data\Managed\UnityEngine.CoreModule.dll" Private="false" />
+  </ItemGroup>
+</Project>
+

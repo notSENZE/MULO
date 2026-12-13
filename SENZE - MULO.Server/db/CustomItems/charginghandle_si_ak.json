@@ -1,0 +1,37 @@
+{
+  "6b0fe9c11887e58b6ccce203": {
+    "itemTplToClone": "6130ca3fd92c473c77020dbd",
+    "parentId": "55818a6f4bdc2db9688b456b",
+    "handbookParentId": "5b5f751486f77447ec5d770c",
+    "overrideProperties": {
+	  "Prefab": {
+        "path": "charginghandle_si_ak.bundle",
+        "rcid": ""
+      },
+      "Accuracy": 0,
+      "BackgroundColor": "green",
+      "CanSellOnRagfair": false,
+      "Ergonomics": 4.5,
+      "Recoil": 0,
+      "RarityPvE": "Rare",
+      "Weight": 0.015
+    },
+    "locales": {
+      "en": {
+        "name": "SENVEC CH-01 AK charging handle",
+        "shortName": "CH-01",
+        "description": "The AK charging handle gives the user an enhanced oversized knob to operate the weapon more easily."
+      }
+    },
+    "fleaPriceRoubles": 51125,
+    "handbookPriceRoubles": 13541,
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoStaticLootContainers": false,
+	"addtoModSlots": true,
+    "modSlot": [
+      "mod_charge"
+    ],
+    "staticLootContainers": [] 
+  }
+}

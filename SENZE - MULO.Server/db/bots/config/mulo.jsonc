@@ -1,0 +1,20 @@
+{
+  "type": "mulo",
+  "presetBatch": 1,
+  "isBoss": true,
+  "mustHaveUniqueName": false,
+  "itemSpawnLimits": {},
+  "equipment": {
+    "forceStock": false,
+    "laserIsActiveChancePercent": 0,
+    "lightIsActiveDayChancePercent": 0,
+    "lightIsActiveNightChancePercent": 0,
+    "nvgIsActiveChanceDayPercent": 0,
+    "nvgIsActiveChanceNightPercent": 100,
+    "weaponModLimits": {
+      "lightLaserLimit": 1,
+      "scopeLimit": 2
+    },
+    "filterPlatesByLevel": false
+  }
+}

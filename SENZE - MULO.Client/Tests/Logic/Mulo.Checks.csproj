@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <SptRoot Condition="'$(SptRoot)' == ''">S:\SPT</SptRoot>
+    <MoreBotsRoot Condition="'$(MoreBotsRoot)' == ''">$(SptRoot)</MoreBotsRoot>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\..\SENZE - MULO.Server\Shared\*.cs" Link="Shared\%(Filename)%(Extension)" />
+    <Reference Include="Mono.Cecil" HintPath="$(SptRoot)\BepInEx\core\Mono.Cecil.dll" />
+    <Reference Include="MoreBotsPrepatch" HintPath="$(MoreBotsRoot)\BepInEx\patchers\MoreBotsPrepatch\MoreBotsPrepatch.dll" />
+    <Reference Include="Mulo.Prepatch" HintPath="..\..\Prepatch\bin\Release\net471\Mulo.Prepatch.dll" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,70 @@
+SENZE - MULO - THIRD-PARTY NOTICES
+Review date: 13 December 2026
+
+The proprietary permission in ../LICENSE applies only to Senze's original
+portions. It does not replace, revoke or restrict third-party licenses.
+Identification below does not imply endorsement by any third-party author.
+
+SEPARATELY INSTALLED RUNTIME DEPENDENCIES / API REFERENCES
+
+MoreBotsAPI 2.1.2 - TacticalToaster
+https://github.com/TacticalToaster/MoreBotsAPI
+The reviewed repository LICENSE and README identify CC BY-NC-SA 4.0; the
+server metadata inconsistently says MIT. The repository license is reproduced
+in LICENSES/MoreBotsAPI-CC-BY-NC-SA-4.0.txt for reference. Its README also asks
+developers to obtain the author's permission before implementing the API.
+Mulo calls the separately installed API; MoreBotsAPI binaries are not bundled.
+Mulo's proprietary notice is not a relicensing of MoreBotsAPI.
+
+WTT-CommonLib 3.0.8 - GrooveypenguinX / WelcomeToThursday
+https://github.com/WelcomeToThursday/WTT-CommonLib/tree/3.0.8
+Both reviewed server and client project files declare MIT. No separate LICENSE
+file was present in the reviewed source archive. Mulo uses its public services;
+WTT binaries and service implementations are not bundled in the Mulo release.
+
+BigBrain 1.5.0 and Waypoints 1.9.0 - DrakiaXYZ
+https://github.com/DrakiaXYZ/SPT-BigBrain
+https://github.com/DrakiaXYZ/SPT-Waypoints
+MIT notices are reproduced in LICENSES/BigBrain-MIT.txt and
+LICENSES/Waypoints-MIT.txt. These dependencies are installed separately.
+
+SAIN 4.5.1 - Solarint (optional compatibility)
+https://github.com/Solarint/SAIN
+MIT notice: LICENSES/SAIN-MIT.txt. Mulo performs a targeted compatibility hook
+against an installed SAIN. SAIN code and binaries are not bundled.
+
+SPT server 4.1.6, reviewed commit 731d7a2a4418865c37141862ec5ad2451525f7f8
+https://github.com/SP-Tushonka/server-csharp
+The reviewed server source identifies Archangel / Single Player Tushonka,
+based on SPT, and CC BY-NC-SA 4.0. The supplied notice is reproduced in
+LICENSES/SPT-Server-CC-BY-NC-SA-4.0.txt. Mulo uses separately installed server
+assemblies. Shared API signatures and functional data types are not claimed
+as Senze's exclusive inventions.
+
+SPT client modules 4.1.6
+https://github.com/sp-tarkov/modules
+The reviewed modules archive contains the NCSA license, Copyright (c) 2024
+SPT, reproduced in LICENSES/SPT-Modules-NCSA.txt. The modules are not bundled.
+
+BepInEx, Harmony, Mono.Cecil, Newtonsoft.Json, Unity and EFT runtime assemblies
+are external runtime/reference components; their DLLs are not included in the
+Mulo release. Their respective owners retain all rights in those components.
+
+BUILD-ONLY DEPENDENCY
+
+AssetsTools.NET 3.0.5 - nesrak1
+https://github.com/nesrak1/AssetsTools.NET
+The package metadata declares MIT. The head-bundle preparation used a
+PackageReference; AssetsTools.NET source or binaries are not bundled here. Unity
+Editor is also a separately obtained build tool, not a component of this mod.
+
+GAME-DERIVED AND USER-SUPPLIED ASSETS
+
+Escape from Tarkov is a product of Battlestate Games. Original game material,
+including the Eric head mesh/rig and game-derived equipment, textures, shaders,
+audio or other embedded dependencies, retains its original ownership and is
+not relicensed as Senze's exclusive property. The proprietary notice covers
+only rights actually held by Senze in the supplied modifications and original
+content. This notice does not itself establish permission to redistribute
+third-party assets, nor does it replace the game's or Unity's applicable terms.
+

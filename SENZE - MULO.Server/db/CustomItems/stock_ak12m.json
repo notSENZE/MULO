@@ -1,0 +1,37 @@
+{
+  "6b0c984f8d987b24e8ffb285": {
+    "itemTplToClone": "6761779c48fa5c377e06fc3f",
+    "parentId": "55818a594bdc2db9688b456a",
+    "handbookParentId": "5b5f757486f774093e6cb507",
+    "overrideProperties": {
+	  "Prefab": {
+        "path": "stock_ak12m_m.bundle",
+        "rcid": ""
+      },
+      "Accuracy": 1,
+      "BackgroundColor": "green",
+      "CanSellOnRagfair": false,
+      "Ergonomics": 16,
+      "Recoil": -30,
+      "RarityPvE": "Rare",
+      "Weight": 0.397
+    },
+    "locales": {
+      "en": {
+        "name": "AK-12M stock (Black)",
+        "shortName": "AK12M",
+        "description": "A polymer buttstock for the modern AK platform folding weapons. Manufactured by Kalashnikov Concern."
+      }
+    },
+    "fleaPriceRoubles": 125000,
+    "handbookPriceRoubles": 50000,
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoStaticLootContainers": false,
+	"addtoModSlots": true,
+    "modSlot": [
+      "mod_stock"
+    ],
+    "staticLootContainers": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "6b1200019473210000000001": {
+    "path": "mulo_head.bundle",
+    "addHeadToPlayer": false,
+    "availableAsDefault": false,
+    "side": [
+      "Savage"
+    ],
+    "locales": {
+      "en": "Mulo"
+    }
+  }
+}

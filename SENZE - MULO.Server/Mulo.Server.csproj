@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.0</Version>
+    <AssemblyName>Mulo.Server</AssemblyName>
+    <SptRoot Condition="'$(SptRoot)' == ''">S:\SPT</SptRoot>
+    <MoreBotsRoot Condition="'$(MoreBotsRoot)' == ''">$(SptRoot)</MoreBotsRoot>
+    <ServerPath>$(SptRoot)\SPT_Runtime</ServerPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Tests\**\*.cs" />
+    <Reference Include="SPTarkov.Reflection" HintPath="$(ServerPath)\SPTarkov.Reflection.dll" Private="false" />
+    <Reference Include="SPTarkov.Common" HintPath="$(ServerPath)\SPTarkov.Common.dll" Private="false" />
+    <Reference Include="SPTarkov.DI" HintPath="$(ServerPath)\SPTarkov.DI.dll" Private="false" />
+    <Reference Include="SPTarkov.Server.Core" HintPath="$(ServerPath)\SPTarkov.Server.Core.dll" Private="false" />
+    <Reference Include="SemanticVersioning" HintPath="$(ServerPath)\SemanticVersioning.dll" Private="false" />
+    <Reference Include="MoreBotsServer" HintPath="$(MoreBotsRoot)\SPT_Runtime\user\mods\MoreBotsServer\MoreBotsServer.dll" Private="false" />
+    <Reference Include="WTT-ServerCommonLib" HintPath="$(ServerPath)\user\mods\WTT-ServerCommonLib\WTT-ServerCommonLib.dll" Private="false" />
+    <Content Include="db\**\*;config\**\*;bundles.json;bundles\**\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
+

@@ -1,0 +1,337 @@
+{
+  "6b0f1123c1b7f6513aa00e17": {
+    "itemTplToClone": "5ac4cd105acfc40016339859",
+    "parentId": "5447b5f14bdc2d61278b4567",
+    "handbookParentId": "5b5f78fc86f77409407a7f90",
+    "overrideProperties": {
+      "ammoCaliber": "Caliber6x49",
+      "bFirerate": 750,
+	  "bHearDist": 60,
+      "BackgroundColor": "green",
+	  "BurstShotsCount": 3,
+	  "BaseMalfunctionChance": 0.1771,
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+	  "CoolFactorGun": 2.888,
+      "defAmmo": "6b1027ed3d1de657ba3f6718",
+      "defMagType": "6b1027e0ff3ce8ad5efe846c",
+      "Ergonomics": 46,
+      "RarityPvE": "Rare",
+      "RecoilForceUp": 95,
+      "RecoilForceBack": 280,
+      "RecoilAngle": 90,
+      "RecolDispersion": 6,
+      "RecoilReturnSpeedHandRotation": 2.7,
+      "RecoilDampingHandRotation": 0.85,
+	  "RecoilStableIndexShot": 3,
+	  "RecoilStableAngleIncreaseStep": 2.5,
+      "RepairCost": 455,
+	  "Velocity": 1.95,
+      "weapClass": "assaultRifle",
+	  "Weight": 1.992,
+      "weapFireType": [
+		"fullauto",
+        "single",
+        "burst"
+      ],
+      "Slots": [
+        {
+          "_name": "mod_gas_block",
+          "_id": "6b0f1130e23778e7d42e3855",
+          "_parent": "6b0f1123c1b7f6513aa00e17",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a01ad4786f77450561fda02"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_launcher",
+          "_id": "6af065bf4b98144a96b182d4",
+          "_parent": "6b0f1123c1b7f6513aa00e17",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_muzzle",
+          "_id": "6b0f1134db09df002de79445",
+          "_parent": "6b0f1123c1b7f6513aa00e17",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "615d8f5dd92c473c770212ef"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_pistol_grip",
+          "_id": "6b0f113877380b341ec532ce",
+          "_parent": "6b0f1123c1b7f6513aa00e17",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6087e663132d4d12c81fd96b"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_reciever",
+          "_id": "6b0f113cae2112c521e9852d",
+          "_parent": "6b0f1123c1b7f6513aa00e17",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5d2c76ed48f03532f2136169"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_sight_rear",
+          "_id": "6b0f11401a1860848a050806",
+          "_parent": "6b0f1123c1b7f6513aa00e17",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_stock",
+          "_id": "6b0f1143a60c107e70922b73",
+          "_parent": "6b0f1123c1b7f6513aa00e17",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6b0c984f8d987b24e8ffb285"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_magazine",
+          "_id": "6b0f11472248746fc6971ace",
+          "_parent": "6b0f1123c1b7f6513aa00e17",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "6b1027e0ff3ce8ad5efe846c"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c394bdc2dae468b4577"
+        },
+        {
+          "_name": "mod_mount_000",
+          "_id": "6b0f114b940b3558efeca4fa",
+          "_parent": "6b0f1123c1b7f6513aa00e17",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_charge",
+          "_id": "6b0f114f5b144de79c49093e",
+          "_parent": "6b0f1123c1b7f6513aa00e17",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6130ca3fd92c473c77020dbd"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "Chambers": [
+        {
+          "_name": "patron_in_weapon",
+          "_id": "6b0f1152620da8a2ed45a728",
+          "_parent": "6b0f1123c1b7f6513aa00e17",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6b1027ed3d1de657ba3f6718"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "MULO's enhanced AK-74M assault rifle",
+        "shortName": "MULO's AK",
+        "description": "MULO's enhanced AK-74M."
+      }
+    },
+    "masteries": true,
+	"masterySections": [
+      {
+        "Level2": 1500,
+        "Level3": 3000,
+        "Name": "AKM",
+        "Templates": [
+          "6b0f1123c1b7f6513aa00e17"
+        ]
+      }
+    ],
+    "fleaPriceRoubles": 69878,
+    "handbookPriceRoubles": 13544,
+    "addtoBots": true,
+    "addtoModSlots": true,
+    "addtoStaticLootContainers": true,
+    "addtoTraders": false,
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_id": "6b0f11570e701c73f16eb4be",
+        "_type": "Preset",
+        "_changeWeaponName": false,
+        "_name": "MULO's AK-74M",
+        "_parent": "6b0f1169d4f79ea28e1a0eae",
+        "_items": [
+          {
+            "_id": "6b0f1169d4f79ea28e1a0eae",
+            "_tpl": "6b0f1123c1b7f6513aa00e17"
+          },
+          {
+            "_id": "6b0f118a3e97a838f6d0768f",
+            "_tpl": "5a01ad4786f77450561fda02",
+            "parentId": "6b0f1169d4f79ea28e1a0eae",
+            "slotId": "mod_gas_block"
+          },
+          {
+            "_id": "6b0f119342f8492081c0636e",
+            "_tpl": "6b0f3be04792b9310e8a4a29",
+            "parentId": "6b0f118a3e97a838f6d0768f",
+            "slotId": "mod_handguard"
+          },
+		  {
+            "_id": "6b0f45247c6a8a63c8215a62",
+            "_tpl": "665d5d9e338229cfd6078da1",
+            "parentId": "6b0f119342f8492081c0636e",
+            "slotId": "mod_foregrip"
+          },
+          {
+            "_id": "6b0f119786150b220e00bb8d",
+            "_tpl": "615d8f5dd92c473c770212ef",
+            "parentId": "6b0f1169d4f79ea28e1a0eae",
+            "slotId": "mod_muzzle"
+          },
+		  {
+            "_id": "6b0f2716b9f6ef6ea33731ff",
+            "_tpl": "615d8f8567085e45ef1409ca",
+            "parentId": "6b0f119786150b220e00bb8d",
+            "slotId": "mod_muzzle"
+          },
+          {
+            "_id": "6b0f119c611be2c7eded2ccb",
+            "_tpl": "6087e663132d4d12c81fd96b",
+            "parentId": "6b0f1169d4f79ea28e1a0eae",
+            "slotId": "mod_pistol_grip"
+          },
+          {
+            "_id": "6b0f11a037d281742416355d",
+            "_tpl": "5d2c76ed48f03532f2136169",
+            "parentId": "6b0f1169d4f79ea28e1a0eae",
+            "slotId": "mod_reciever"
+          },
+		  {
+            "_id": "6b0f278cb283b8e21b281ee8",
+            "_tpl": "655f13e0a246670fb0373245",
+            "parentId": "6b0f11a037d281742416355d",
+            "slotId": "mod_scope"
+          },
+          {
+            "_id": "6b0f11a71acdbcc897a311bb",
+            "_tpl": "6b0c984f8d987b24e8ffb285",
+            "parentId": "6b0f1169d4f79ea28e1a0eae",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "6b0f11b12c2b9595626545b3",
+            "_tpl": "6b1027e0ff3ce8ad5efe846c",
+            "parentId": "6b0f1169d4f79ea28e1a0eae",
+            "slotId": "mod_magazine"
+          }
+        ],
+        "_encyclopedia": "6b0f1123c1b7f6513aa00e17"
+      }
+    ],
+    "staticLootContainers": []
+  }
+}

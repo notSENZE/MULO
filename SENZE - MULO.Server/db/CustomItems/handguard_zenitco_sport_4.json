@@ -1,0 +1,221 @@
+{
+  "6b0f3be04792b9310e8a4a29": {
+    "itemTplToClone": "5c17664f2e2216398b5a7e3c",
+    "parentId": "55818a104bdc2db9688b4569",
+    "handbookParentId": "5b5f75e486f77447ec5d7712",
+    "overrideProperties": {
+	  "Prefab": {
+        "path": "handguard_zenitco_sport_4.bundle",
+        "rcid": ""
+      },
+	  "Accuracy": 1,
+	  "BackgroundColor": "green",
+	  "CanRequireOnRagfair": false,
+	  "CanSellOnRagfair": false,
+	  "CoolFactor": 1.082,
+	  "ConflictingItems": [
+	    "5ac66d015acfc400180ae6e4",
+		"5ac66d725acfc43b321d4b60",
+		"5ac66d9b5acfc4001633997a",
+		"59c6633186f7740cf0493bb9",
+		"59d64ec286f774171d1e0a42",
+		"59e649f986f77411d949b246",
+		"5ac4cd105acfc40016339859",
+		"5644bd2b4bdc2d3b4c8b4572",
+		"5ab8e9fcd8ce870019439434",
+		"5bf3e0490db83400196199af"
+	  ],
+	  "Ergonomics": 14,
+	  "HeatFactor": 0.906,
+	  "RarityPvE": "Superrare",
+	  "Recoil": -5,
+	  "Weight": 0.39,
+	  "Slots": [
+      {
+        "_name": "mod_foregrip",
+        "_id": "6b0f3beb5638ed5992041f76",
+        "_parent": "6b0f3be04792b9310e8a4a29",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "5b7be4895acfc400170e2dd5",
+                "57cffb66245977632f391a99",
+                "57cffcd624597763133760c5",
+                "57cffce524597763b31685d8",
+                "57cffcdd24597763f5110006",
+                "651a8bf3a8520e48047bf708",
+                "651a8e529829226ceb67c319",
+                "665d5d9e338229cfd6078da1",
+                "665edce564fb556f940ab32a"			
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_required": false,
+        "_mergeSlotWithChildren": false,
+        "_proto": "55d30c4c4bdc2db4468b457e"
+      },
+      {
+        "_name": "mod_scope",
+        "_id": "6b0f3befc4b2ee21e458f5e1",
+        "_parent": "6b0f3be04792b9310e8a4a29",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "591c4efa86f7741030027726",
+                "570fd79bd2720bc7458b4583",
+                "570fd6c2d2720bc6458b457f",
+                "558022b54bdc2dac148b458d",
+                "58491f3324597764bc48fa02",
+                "584924ec24597768f12ae244",
+                "5b30b0dc5acfc400153b7124",
+                "6165ac8c290d254f5e6b2f6c",
+                "60a23797a37c940de7062d02",
+                "5d2da1e948f035477b1ce2ba",
+                "5c0505e00db834001b735073",
+                "609a63b6e2ff132951242d09",
+                "584984812459776a704a82a6",
+                "59f9d81586f7744c7506ee62",
+                "570fd721d2720bc5458b4596",
+                "57ae0171245977343c27bfcf",
+                "57fd23e32459772d0805bcf1",
+                "544909bb4bdc2d6f028b4577",
+                "5c06595c0db834001a66af6c",
+                "61605d88ffa6e502ac5e7eeb",
+                "5c5952732e2216398b5abda2",
+                "58d39d3d86f77445bb794ae7",
+                "616554fe50224f204c1da2aa",
+                "5c7d55f52e221644f31bff6a",
+                "616584766ef05c2ce828ef57",
+                "615d8d878004cc50514c3233",
+                "577d128124597739d65d0e56",
+                "58d2664f86f7747fec5834f6",
+                "5649a2464bdc2d91118b45a8",
+                "61714b2467085e45ef140b2c",
+                "5a33b2c9c4a282000c5a9511",
+                "644a3df63b0b6f03e101e065",
+                "64785e7c19d732620e045e15",
+                "655f13e0a246670fb0373245"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_required": false,
+        "_mergeSlotWithChildren": false,
+        "_proto": "55d30c4c4bdc2db4468b457e"
+      },
+	  {
+        "_name": "mod_scope_000",
+        "_id": "6b0f3bf21edb9128b667f154",
+        "_parent": "6b0f3be04792b9310e8a4a29",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "591c4efa86f7741030027726",
+                "570fd79bd2720bc7458b4583",
+                "570fd6c2d2720bc6458b457f",
+                "558022b54bdc2dac148b458d",
+                "58491f3324597764bc48fa02",
+                "584924ec24597768f12ae244",
+                "5b30b0dc5acfc400153b7124",
+                "6165ac8c290d254f5e6b2f6c",
+                "60a23797a37c940de7062d02",
+                "5d2da1e948f035477b1ce2ba",
+                "5c0505e00db834001b735073",
+                "609a63b6e2ff132951242d09",
+                "584984812459776a704a82a6",
+                "59f9d81586f7744c7506ee62",
+                "570fd721d2720bc5458b4596",
+                "57ae0171245977343c27bfcf",
+                "57fd23e32459772d0805bcf1",
+                "544909bb4bdc2d6f028b4577",
+                "5c06595c0db834001a66af6c",
+                "61605d88ffa6e502ac5e7eeb",
+                "5c5952732e2216398b5abda2",
+                "58d39d3d86f77445bb794ae7",
+                "616554fe50224f204c1da2aa",
+                "5c7d55f52e221644f31bff6a",
+                "616584766ef05c2ce828ef57",
+                "615d8d878004cc50514c3233",
+                "577d128124597739d65d0e56",
+                "58d2664f86f7747fec5834f6",
+                "5649a2464bdc2d91118b45a8",
+                "61714b2467085e45ef140b2c",
+                "5a33b2c9c4a282000c5a9511",
+                "644a3df63b0b6f03e101e065",
+                "64785e7c19d732620e045e15",
+                "655f13e0a246670fb0373245"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_required": false,
+        "_mergeSlotWithChildren": false,
+        "_proto": "55d30c4c4bdc2db4468b457e"
+      },
+      {
+        "_name": "mod_mount_001",
+        "_id": "6b0f3bf73c9500561ba0775e",
+        "_parent": "6b0f3be04792b9310e8a4a29",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "5b7be47f5acfc400170e2dd2",
+                "6269220d70b6c02e665f2635",
+                "6269545d0e57f218e4548ca2"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_required": false,
+        "_mergeSlotWithChildren": false,
+        "_proto": "55d30c4c4bdc2db4468b457e"
+      },
+      {
+        "_name": "mod_mount_002",
+        "_id": "6b0f3bfb19db7593415536b2",
+        "_parent": "6b0f3be04792b9310e8a4a29",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "5b7be47f5acfc400170e2dd2",
+                "6269220d70b6c02e665f2635",
+                "6269545d0e57f218e4548ca2"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_required": false,
+        "_mergeSlotWithChildren": false,
+        "_proto": "55d30c4c4bdc2db4468b457e"
+      }
+     ]
+    },
+    "locales": {
+      "en": {
+        "name": "Zenitco Sport 4 M-LOK handguard",
+        "shortName": "Sport4",
+        "description": "The Sport-4 Kit is specifically engineered for compatibility with a range of AK models, ensuring seamless integration and improved performance."
+      }
+    },
+    "fleaPriceRoubles": 112547,
+    "handbookPriceRoubles": 25699,
+    "addtoBots": false,
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_handguard"
+    ],
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": []
+  }
+}

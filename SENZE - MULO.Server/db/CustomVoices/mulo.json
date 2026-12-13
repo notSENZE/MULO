@@ -1,0 +1,10 @@
+{
+  "6b1100019473210000000001": {
+    "name": "MULO",
+    "bundlePath": "mulo_voice.bundle",
+    "addVoiceToPlayer": false,
+    "sideSpecificVoice": ["Savage"],
+    "addToBotTypes": { "mulo": 1 },
+    "locales": { "en": "Mulo" }
+  }
+}

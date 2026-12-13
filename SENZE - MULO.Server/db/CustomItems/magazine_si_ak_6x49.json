@@ -1,0 +1,57 @@
+{
+  "6b1027e0ff3ce8ad5efe846c": {
+    "itemTplToClone": "55d482194bdc2d1d4e8b456b",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+	  "Prefab": {
+        "path": "magazine_si_ak_6x49.bundle",
+        "rcid": ""
+      },
+      "BackgroundColor": "green",
+      "Ergonomics": -5.5,
+	  "Cartridges": [
+        {
+          "_id": "6b1027e69d4681fa13d2e09d",
+          "_max_count": 60,
+          "_name": "cartridges",
+          "_parent": "6b1027e0ff3ce8ad5efe846c",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6b1027ed3d1de657ba3f6718"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "ConflictingItems": [],
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": false,
+      "CheckTimeModifier": 0,
+      "RarityPvE": "Rare",
+      "LoadUnloadModifier": 0,
+      "MalfunctionChance": 0.16
+    },
+    "locales": {
+      "en": {
+        "name": "MULO's 6x49mm 60-round magazine",
+        "shortName": "MULO",
+        "description": "A special prototype of a 60-round magazine for the experimental 6x49mm caliber."
+      }
+    },
+    "fleaPriceRoubles": 65565,
+    "handbookPriceRoubles": 11256,
+    "addtoBots": false,
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_magazine"
+    ],
+    "addtoStaticLootContainers": false,
+    "addtoTraders": false,
+    "staticLootContainers": []
+  }
+}
